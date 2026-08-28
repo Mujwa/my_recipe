@@ -1,1 +1,1 @@
-# my_recipe
+# my_recipe project is all about displaying different varieties of food recipes globally
